@@ -1,6 +1,4 @@
-
 name: Build llama.cpp for Android ARMv7
-
 on:
   workflow_dispatch:
 
